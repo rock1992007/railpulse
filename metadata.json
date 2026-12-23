@@ -1,0 +1,6 @@
+{
+  "name": "RailPulse",
+  "description": "Seamless train route finder, live delay and platform change alerts, interactive seat selection, secure checkout, booking history, station travel guides, and live speech translation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

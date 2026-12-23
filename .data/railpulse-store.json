@@ -1,0 +1,53 @@
+{
+  "users": [],
+  "bookings": [],
+  "alerts": [
+    {
+      "id": "al-1",
+      "routeId": "rt-102",
+      "trainNumber": "SWR 12658",
+      "stationCode": "SBC",
+      "stationName": "KSR Bengaluru City Junction",
+      "type": "platform_change",
+      "previousPlatform": "5",
+      "newPlatform": "7",
+      "message": "SWR 12658 to Whitefield moved from Platform 5 to Platform 7 due to inbound turn-around.",
+      "timestampIso": "2026-12-21T16:42:00.000Z"
+    },
+    {
+      "id": "al-2",
+      "routeId": "rt-109",
+      "trainNumber": "SWR 06578",
+      "stationCode": "BYPL",
+      "stationName": "Baiyappanahalli Junction",
+      "type": "delay",
+      "delayMinutes": 18,
+      "message": "SWR 06578 to Carmelaram running 18 minutes behind schedule due to crossing signal hold near Bellandur Road.",
+      "timestampIso": "2026-12-21T16:38:00.000Z"
+    },
+    {
+      "id": "al-3",
+      "routeId": "rt-107",
+      "trainNumber": "SWR 06591",
+      "stationCode": "YPR",
+      "stationName": "Yesvantpur Junction",
+      "type": "platform_change",
+      "previousPlatform": "2",
+      "newPlatform": "4",
+      "delayMinutes": 5,
+      "message": "SWR 06591 Airport MEMU reassigned to Platform 4 (+5 min departure hold).",
+      "timestampIso": "2026-12-21T16:31:00.000Z"
+    },
+    {
+      "id": "al-4",
+      "routeId": "rt-104",
+      "trainNumber": "SWR 06535",
+      "stationCode": "SBC",
+      "stationName": "KSR Bengaluru City Junction",
+      "type": "boarding",
+      "newPlatform": "8",
+      "message": "SWR 06535 to Airport Halt is now boarding at Platform 8. Shuttle links meet arrival.",
+      "timestampIso": "2026-12-21T16:28:00.000Z"
+    }
+  ]
+}
